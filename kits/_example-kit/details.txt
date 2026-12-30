@@ -6,3 +6,5 @@ Highlight: The page you are proudest of
 Pages: 34
 Theme: Story & Field
 Colors: #1E2A44 #5B1E35 #C69A3F
+Layout: letter
+Border: garden

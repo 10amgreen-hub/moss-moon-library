@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 156" width="232" height="312" role="img" aria-label="The Star tarot charm">
+  <title>The Star tarot charm</title>
+<!-- Rounded tarot card slate body -->
+  <rect x="12" y="10" width="92" height="136" rx="10" fill="#25272B" stroke="#ECEAE4" stroke-width="2.6"/>
+  <rect x="19" y="17" width="78" height="122" rx="6" fill="none" stroke="#DFC072" stroke-width="1.4"/>
+  <!-- Corner diamonds -->
+  <polygon points="24,24 27,27 24,30 21,27" fill="#E6B3BE"/>
+  <polygon points="92,24 95,27 92,30 89,27" fill="#E6B3BE"/>
+  <polygon points="24,126 27,129 24,132 21,129" fill="#E6B3BE"/>
+  <polygon points="92,126 95,129 92,132 89,129" fill="#E6B3BE"/>
+  <!-- Large eight-point chalk gold star -->
+  <g transform="translate(58 64)">
+    <polygon points="0,-28 5,-7 26,0 5,7 0,28 -5,7 -26,0 -5,-7" fill="#F0E2A0" stroke="#25272B" stroke-width="1.2"/>
+    <polygon points="0,-16 4,-4 16,0 4,4 0,16 -4,4 -16,0 -4,-4" transform="rotate(45)" fill="#DFC072"/>
+    <circle cx="0" cy="0" r="4.5" fill="#25272B" stroke="#ECEAE4" stroke-width="1.4"/>
+  </g>
+  <!-- Companion tiny stars -->
+  <polygon points="34,42 36,46 40,48 36,50 34,54 32,50 28,48 32,46" fill="#ECEAE4"/>
+  <polygon points="82,42 84,46 88,48 84,50 82,54 80,50 76,48 80,46" fill="#ECEAE4"/>
+  <circle cx="34" cy="84" r="2.5" fill="#E6B3BE"/>
+  <circle cx="82" cy="84" r="2.5" fill="#E6B3BE"/>
+  <!-- Wobbly chalk water waves -->
+  <path d="M 28 106 Q 38 100 48 106 Q 58 112 68 106 Q 78 100 88 106" fill="none" stroke="#9BC6D9" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 32 117 Q 42 111 52 117 Q 62 123 72 117 Q 80 112 86 116" fill="none" stroke="#9BC6D9" stroke-width="2" stroke-linecap="round" opacity="0.78"/>
+</svg>

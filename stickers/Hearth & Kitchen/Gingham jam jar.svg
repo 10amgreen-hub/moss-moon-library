@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 144" width="240" height="288" role="img" aria-label="Gingham jam jar">
+  <title>Gingham jam jar</title>
+<!-- Glass jar body -->
+  <path d="M 28 52 C 24 58, 22 66, 22 76 L 22 118 C 22 128, 30 134, 42 134 L 78 134 C 90 134, 98 128, 98 118 L 98 76 C 98 66, 96 58, 92 52 Z" fill="#A3302A" stroke="#3B2818" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Berry jam shimmer -->
+  <path d="M 28 66 L 92 66 L 92 118 C 92 124, 86 128, 78 128 L 42 128 C 34 128, 28 124, 28 118 Z" fill="#8C2320"/>
+  <path d="M 32 70 L 32 114" stroke="#FDF8EB" stroke-width="3.2" stroke-linecap="round" opacity="0.38"/>
+  <!-- Cream scalloped label -->
+  <rect x="33" y="78" width="54" height="36" rx="6" fill="#FDF8EB" stroke="#3B2818" stroke-width="2"/>
+  <rect x="37" y="82" width="46" height="28" rx="3" fill="none" stroke="#D9A432" stroke-width="1.3"/>
+  <!-- Tiny berry sprig on label -->
+  <path d="M 52 90 Q 46 86 50 84 Q 55 86 57 91 Z" fill="#5F7038"/>
+  <path d="M 68 90 Q 74 86 70 84 Q 65 86 63 91 Z" fill="#5F7038"/>
+  <circle cx="56" cy="98" r="4.2" fill="#A3302A" stroke="#3B2818" stroke-width="1.3"/>
+  <circle cx="64" cy="100" r="4.2" fill="#A3302A" stroke="#3B2818" stroke-width="1.3"/>
+  <circle cx="60" cy="92" r="4" fill="#B55B3F" stroke="#3B2818" stroke-width="1.3"/>
+  <!-- Gingham cloth lid cover -->
+  <path d="M 28 36 C 28 24, 42 20, 60 20 C 78 20, 92 24, 92 36 L 100 54 C 92 58, 84 54, 76 58 C 68 54, 52 54, 44 58 C 36 54, 28 58, 20 54 Z" fill="#FDF8EB" stroke="#3B2818" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Gingham stripes -->
+  <path d="M 38 23 L 34 55 M 54 20 L 52 55 M 70 20 L 72 55 M 86 24 L 90 55" stroke="#A3302A" stroke-width="5" opacity="0.34"/>
+  <path d="M 28 32 L 92 32 M 24 44 L 96 44" stroke="#A3302A" stroke-width="5" opacity="0.34"/>
+  <!-- Twine bow around neck -->
+  <path d="M 26 52 Q 60 58 94 52" fill="none" stroke="#D9A432" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M 26 52 Q 60 58 94 52" fill="none" stroke="#3B2818" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M 59 56 L 52 70 M 61 56 L 68 70" stroke="#D9A432" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 60 55 C 50 48, 44 58, 54 62 C 58 63, 60 58, 60 55 C 60 58, 62 63, 66 62 C 76 58, 70 48, 60 55 Z" fill="#D9A432" stroke="#3B2818" stroke-width="1.6"/>
+</svg>

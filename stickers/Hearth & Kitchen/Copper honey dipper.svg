@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 132" width="264" height="264" role="img" aria-label="Copper honey dipper">
+  <title>Copper honey dipper</title>
+<!-- Diagonal wooden/copper handle anchored firmly into dipper head -->
+  <path d="M 24 108 L 82 50" stroke="#3B2818" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 24 108 L 82 50" stroke="#B55B3F" stroke-width="5.2" stroke-linecap="round"/>
+  <circle cx="22" cy="110" r="5" fill="#D9A432" stroke="#3B2818" stroke-width="2"/>
+  <!-- Dripping honey strand anchored into dipper grooves -->
+  <path d="M 94 52 C 94 72, 98 84, 94 94 C 90 84, 90 72, 94 52 Z" fill="#D9A432" stroke="#3B2818" stroke-width="1.8"/>
+  <!-- Grooved honey dipper head -->
+  <g transform="translate(88 44) rotate(45)">
+    <rect x="-15" y="-20" width="30" height="40" rx="14" fill="#C97B3A" stroke="#3B2818" stroke-width="2.6"/>
+    <line x1="-15" y1="-10" x2="15" y2="-10" stroke="#3B2818" stroke-width="2.6"/>
+    <line x1="-15" y1="0" x2="15" y2="0" stroke="#3B2818" stroke-width="2.6"/>
+    <line x1="-15" y1="10" x2="15" y2="10" stroke="#3B2818" stroke-width="2.6"/>
+    <!-- Golden honey coating -->
+    <path d="M -13 2 Q 0 8 13 2 L 13 14 Q 0 22 -13 14 Z" fill="#E6AE35" opacity="0.88"/>
+  </g>
+  <!-- Falling honey droplet -->
+  <path d="M 94 100 C 98 106, 100 112, 94 116 C 88 112, 90 106, 94 100 Z" fill="#E6AE35" stroke="#3B2818" stroke-width="1.8"/>
+  <!-- Chamomile blossom accent -->
+  <g transform="translate(46 42)">
+    <ellipse cx="0" cy="-10" rx="4" ry="7" fill="#FDF8EB" stroke="#3B2818" stroke-width="1.4"/>
+    <ellipse cx="0" cy="10" rx="4" ry="7" fill="#FDF8EB" stroke="#3B2818" stroke-width="1.4"/>
+    <ellipse cx="-10" cy="0" rx="7" ry="4" fill="#FDF8EB" stroke="#3B2818" stroke-width="1.4"/>
+    <ellipse cx="10" cy="0" rx="7" ry="4" fill="#FDF8EB" stroke="#3B2818" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="5.5" fill="#D9A432" stroke="#3B2818" stroke-width="1.6"/>
+  </g>
+</svg>

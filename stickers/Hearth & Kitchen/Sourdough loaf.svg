@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 116" width="288" height="232" role="img" aria-label="Sourdough loaf">
+  <title>Sourdough loaf</title>
+<!-- Folded linen tea towel underneath -->
+  <path d="M 14 82 L 130 82 L 136 102 L 8 102 Z" fill="#FDF8EB" stroke="#3B2818" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="20" y1="90" x2="124" y2="90" stroke="#A3302A" stroke-width="2.4" opacity="0.65"/>
+  <line x1="16" y1="96" x2="128" y2="96" stroke="#A3302A" stroke-width="1.2" opacity="0.5"/>
+  <!-- Golden crusted boule -->
+  <path d="M 20 84 C 20 42, 44 24, 72 24 C 100 24, 124 42, 124 84 C 124 90, 118 92, 112 92 L 32 92 C 26 92, 20 90, 20 84 Z" fill="#C97B3A" stroke="#3B2818" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Warm flour dusting on dome -->
+  <ellipse cx="72" cy="48" rx="34" ry="18" fill="#F2D7A8" opacity="0.52"/>
+  <!-- Rustic ear score -->
+  <path d="M 42 54 Q 72 34 102 54 Q 72 50 42 54 Z" fill="#FDF8EB" stroke="#7C3624" stroke-width="2"/>
+  <!-- Wheat-stalk decorative slashes -->
+  <path d="M 46 66 L 54 62 M 58 64 L 66 60 M 72 62 L 80 58 M 86 64 L 94 60" stroke="#7C3624" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 48 76 Q 72 72 96 76" fill="none" stroke="#8C4823" stroke-width="2" stroke-linecap="round"/>
+  <!-- Flour flecks -->
+  <circle cx="52" cy="40" r="1.8" fill="#FDF8EB" opacity="0.8"/>
+  <circle cx="88" cy="42" r="2" fill="#FDF8EB" opacity="0.8"/>
+  <circle cx="70" cy="34" r="1.5" fill="#FDF8EB" opacity="0.8"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 152" width="256" height="304" role="img" aria-label="Emerald moth window">
+  <title>Emerald moth window</title>
+<!-- Lancet arch frame -->
+  <path d="M 18 140 L 18 64 Q 18 22 64 10 Q 110 22 110 64 L 110 140 Z" fill="#2B4F9E" stroke="#2E2B28" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- Background leaded grid -->
+  <path d="M 64 12 L 64 138 M 20 56 L 108 56 M 20 96 L 108 96 M 20 120 L 108 120" stroke="#2E2B28" stroke-width="2" opacity="0.85"/>
+  <!-- Amber halo behind moth -->
+  <circle cx="64" cy="70" r="34" fill="#D9982B" opacity="0.9" stroke="#2E2B28" stroke-width="2.4"/>
+  <!-- Emerald luna moth wings -->
+  <path d="M 64 68 C 46 46, 22 46, 24 64 C 26 78, 44 82, 64 78 Z" fill="#2E7D5A" stroke="#2E2B28" stroke-width="2.4"/>
+  <path d="M 64 68 C 82 46, 106 46, 104 64 C 102 78, 84 82, 64 78 Z" fill="#2E7D5A" stroke="#2E2B28" stroke-width="2.4"/>
+  <path d="M 64 78 C 46 80, 34 94, 42 106 C 46 112, 48 122, 46 128 C 54 120, 58 106, 64 92 Z" fill="#5CA37E" stroke="#2E2B28" stroke-width="2.4"/>
+  <path d="M 64 78 C 82 80, 94 94, 86 106 C 82 112, 80 122, 82 128 C 74 120, 70 106, 64 92 Z" fill="#5CA37E" stroke="#2E2B28" stroke-width="2.4"/>
+  <!-- Eyespots -->
+  <circle cx="42" cy="64" r="5" fill="#F2D078" stroke="#2E2B28" stroke-width="1.6"/>
+  <circle cx="42" cy="64" r="2" fill="#A3263A"/>
+  <circle cx="86" cy="64" r="5" fill="#F2D078" stroke="#2E2B28" stroke-width="1.6"/>
+  <circle cx="86" cy="64" r="2" fill="#A3263A"/>
+  <!-- Antennae anchored solidly into moth body -->
+  <path d="M 62 64 Q 55 52 50 53 M 66 64 Q 73 52 78 53" fill="none" stroke="#2E2B28" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Moth body -->
+  <ellipse cx="64" cy="76" rx="4.8" ry="15" fill="#FAF6EE" stroke="#2E2B28" stroke-width="2"/>
+  <!-- Top ruby diamond -->
+  <polygon points="64,20 71,30 64,40 57,30" fill="#A3263A" stroke="#2E2B28" stroke-width="2"/>
+</svg>

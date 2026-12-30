@@ -1,0 +1,9 @@
+Title: Fox-Dumpling Kitchen
+Tagline: Butter gingham trim, a fox cook and six white-paper kitchen sheets.
+Description: Six printable kitchen pages covering Suppers This Week, a full recipe sheet, a family favorites list, a pantry inventory, a lined kitchen letter sheet and a matching sticker sheet.
+Highlight: Suppers This Week & What's in the Pantry
+Pages: 6
+Theme: Post & Kitchen
+Colors: #A84420 #F4D57A #3D5B47 #8C2D2D #422B1E
+Layout: recipe
+Border: rooster-gingham

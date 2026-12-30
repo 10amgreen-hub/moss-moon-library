@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 148" width="272" height="296" role="img" aria-label="Cathedral honeybee pane">
+  <title>Cathedral honeybee pane</title>
+<!-- Brass loop connected directly into top hexagon vertex -->
+  <circle cx="68" cy="14" r="6.5" fill="none" stroke="#2E2B28" stroke-width="3"/>
+  <line x1="68" y1="19" x2="68" y2="23" stroke="#2E2B28" stroke-width="3.4"/>
+  <!-- Hexagonal suncatcher -->
+  <polygon points="68,20 120,48 120,104 68,132 16,104 16,48" fill="#FAF6EE" stroke="#2E2B28" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Corner stained glass facets -->
+  <polygon points="68,22 118,49 68,54" fill="#F2D078" stroke="#2E2B28" stroke-width="2"/>
+  <polygon points="68,22 18,49 68,54" fill="#D9982B" stroke="#2E2B28" stroke-width="2"/>
+  <polygon points="18,49 18,103 44,76" fill="#2E7D5A" stroke="#2E2B28" stroke-width="2"/>
+  <polygon points="118,49 118,103 92,76" fill="#2E7D5A" stroke="#2E2B28" stroke-width="2"/>
+  <polygon points="18,103 68,130 68,102" fill="#2B4F9E" stroke="#2E2B28" stroke-width="2"/>
+  <polygon points="118,103 68,130 68,102" fill="#2B4F9E" stroke="#2E2B28" stroke-width="2"/>
+  <!-- Center cream glass hexagon -->
+  <polygon points="68,46 98,62 98,92 68,108 38,92 38,62" fill="#FAF6EE" stroke="#2E2B28" stroke-width="2.4"/>
+  <!-- Honeybee wings -->
+  <ellipse cx="52" cy="68" rx="14" ry="8" transform="rotate(-24 52 68)" fill="#7CA6D4" opacity="0.82" stroke="#2E2B28" stroke-width="2"/>
+  <ellipse cx="84" cy="68" rx="14" ry="8" transform="rotate(24 84 68)" fill="#7CA6D4" opacity="0.82" stroke="#2E2B28" stroke-width="2"/>
+  <ellipse cx="55" cy="79" rx="10" ry="6" transform="rotate(-12 55 79)" fill="#FAF6EE" opacity="0.86" stroke="#2E2B28" stroke-width="1.8"/>
+  <ellipse cx="81" cy="79" rx="10" ry="6" transform="rotate(12 81 79)" fill="#FAF6EE" opacity="0.86" stroke="#2E2B28" stroke-width="1.8"/>
+  <!-- Honeybee body -->
+  <ellipse cx="68" cy="80" rx="10.5" ry="15" fill="#D9982B" stroke="#2E2B28" stroke-width="2.4"/>
+  <path d="M 58.5 76 L 77.5 76 M 58 83 L 78 83 M 60.5 89.5 L 75.5 89.5" stroke="#2E2B28" stroke-width="3"/>
+  <circle cx="68" cy="63" r="6.5" fill="#2E2B28"/>
+  <path d="M 65 59 Q 60 51 56 52 M 71 59 Q 76 51 80 52" fill="none" stroke="#2E2B28" stroke-width="2" stroke-linecap="round"/>
+</svg>

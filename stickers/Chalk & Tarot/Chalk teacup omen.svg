@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 132" width="280" height="264" role="img" aria-label="Chalk teacup omen">
+  <title>Chalk teacup omen</title>
+<!-- Starry chalk steam -->
+  <path d="M 52 46 C 46 34, 60 28, 54 16" fill="none" stroke="#E6B3BE" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 72 42 C 66 30, 80 24, 74 12" fill="none" stroke="#9BC6D9" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="88,24 90,28.5 94.5,30 90,31.5 88,36 86,31.5 81.5,30 86,28.5" fill="#F0E2A0"/>
+  <circle cx="40" cy="28" r="2.2" fill="#F0E2A0"/>
+  <!-- Saucer -->
+  <ellipse cx="66" cy="108" rx="48" ry="12" fill="#25272B" stroke="#ECEAE4" stroke-width="2.6"/>
+  <ellipse cx="66" cy="106" rx="34" ry="6" fill="none" stroke="#9BC6D9" stroke-width="1.4"/>
+  <!-- Teacup handle anchored solidly behind cup wall at both top and bottom -->
+  <path d="M 96 65 C 122 64, 122 92, 84 93" fill="none" stroke="#ECEAE4" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M 96 65 C 122 64, 122 92, 84 93" fill="none" stroke="#25272B" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Teacup bowl -->
+  <path d="M 28 58 L 104 58 C 102 88, 88 104, 66 104 C 44 104, 30 88, 28 58 Z" fill="#25272B" stroke="#ECEAE4" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Rim & tea surface with crescent omen -->
+  <ellipse cx="66" cy="58" rx="38" ry="9" fill="#3B2818" stroke="#ECEAE4" stroke-width="2.4"/>
+  <path d="M 70 53 A 6 6 0 1 0 70 63 A 4.4 4.4 0 1 1 70 53 Z" fill="#F0E2A0"/>
+  <circle cx="52" cy="58" r="1.8" fill="#F0E2A0"/>
+  <circle cx="80" cy="59" r="1.5" fill="#E6B3BE"/>
+  <!-- Chalk botanical motif on cup -->
+  <path d="M 48 84 Q 66 94 84 84" fill="none" stroke="#9BC6D9" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="66,73 68.5,79 74.5,81 68.5,83 66,89 63.5,83 57.5,81 63.5,79" fill="#F0E2A0"/>
+</svg>

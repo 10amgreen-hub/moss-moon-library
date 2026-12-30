@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" width="280" height="280" role="img" aria-label="Chalk compass rose">
+  <title>Chalk compass rose</title>
+<!-- Dark slate diamond badge -->
+  <polygon points="70,10 130,70 70,130 10,70" fill="#25272B" stroke="#ECEAE4" stroke-width="2.6" stroke-linejoin="round"/>
+  <circle cx="70" cy="70" r="44" fill="none" stroke="#9BC6D9" stroke-width="1.6"/>
+  <circle cx="70" cy="70" r="38" fill="none" stroke="#ECEAE4" stroke-width="1" stroke-dasharray="3 4"/>
+  <!-- Minor diagonal points -->
+  <polygon points="70,70 94,46 77,70" fill="#E6B3BE"/>
+  <polygon points="70,70 94,94 70,77" fill="#E6B3BE"/>
+  <polygon points="70,70 46,94 63,70" fill="#9BC6D9"/>
+  <polygon points="70,70 46,46 70,63" fill="#9BC6D9"/>
+  <!-- Major cardinal points -->
+  <polygon points="70,22 78,70 70,64 62,70" fill="#F0E2A0" stroke="#25272B" stroke-width="1.4"/>
+  <polygon points="70,118 78,70 70,76 62,70" fill="#ECEAE4" stroke="#25272B" stroke-width="1.4"/>
+  <polygon points="118,70 70,62 76,70 70,78" fill="#F0E2A0" stroke="#25272B" stroke-width="1.4"/>
+  <polygon points="22,70 70,62 64,70 70,78" fill="#ECEAE4" stroke="#25272B" stroke-width="1.4"/>
+  <!-- Center eye -->
+  <circle cx="70" cy="70" r="7" fill="#25272B" stroke="#F0E2A0" stroke-width="2.2"/>
+  <circle cx="70" cy="70" r="2.6" fill="#E6B3BE"/>
+</svg>

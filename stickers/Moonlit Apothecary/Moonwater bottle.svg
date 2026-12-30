@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 152" width="232" height="304" role="img" aria-label="Moonwater bottle">
+  <title>Moonwater bottle</title>
+<!-- Cork stopper -->
+  <path d="M 46 14 L 70 14 L 68 32 L 48 32 Z" fill="#C9A56A" stroke="#223B2C" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="51" y1="20" x2="65" y2="20" stroke="#8E6F3E" stroke-width="1.4"/>
+  <!-- Glass bottle neck & lip -->
+  <rect x="42" y="30" width="32" height="8" rx="3.5" fill="#EFE6F5" stroke="#223B2C" stroke-width="2.4"/>
+  <rect x="46" y="38" width="24" height="16" fill="#EFE6F5" stroke="#223B2C" stroke-width="2.4"/>
+  <!-- Faceted apothecary body -->
+  <path d="M 46 54 L 22 74 L 22 124 L 36 138 L 80 138 L 94 124 L 94 74 L 70 54 Z" fill="#EFE6F5" stroke="#223B2C" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Shimmering moonwater liquid -->
+  <path d="M 26 84 Q 44 80 58 84 Q 74 88 90 84 L 90 122 L 78 134 L 38 134 L 26 122 Z" fill="#4C3363" opacity="0.88"/>
+  <path d="M 26 96 Q 48 92 90 96 L 90 122 L 78 134 L 38 134 L 26 122 Z" fill="#785094" opacity="0.58"/>
+  <!-- Floating stars & crescent inside liquid -->
+  <path d="M 62 96 A 12 12 0 1 0 62 120 A 9 9 0 1 1 62 96 Z" fill="#F6EDD9"/>
+  <circle cx="72" cy="102" r="2.2" fill="#C9A56A"/>
+  <circle cx="40" cy="118" r="1.8" fill="#F6EDD9"/>
+  <circle cx="76" cy="118" r="1.6" fill="#F6EDD9"/>
+  <!-- Glass specular reflection -->
+  <line x1="30" y1="78" x2="30" y2="118" stroke="#FAF6FC" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  <!-- Twine & connected brass charm around neck -->
+  <line x1="45" y1="47" x2="71" y2="47" stroke="#C9A56A" stroke-width="3"/>
+  <line x1="69" y1="47" x2="72" y2="52" stroke="#C9A56A" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="72" cy="55" r="5" fill="#C9A56A" stroke="#223B2C" stroke-width="1.6"/>
+  <circle cx="72" cy="55" r="2" fill="#4C3363"/>
+</svg>
