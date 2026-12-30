@@ -1,0 +1,3 @@
+# Stickers to hide from the tray, one per line, for example:
+# bugs/luna-moth.png
+# Keep the image itself, because saved pages may still use it.

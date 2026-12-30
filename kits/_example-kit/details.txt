@@ -1,0 +1,8 @@
+# Copy this into your kit's own folder. Only the Title is required.
+Title: The Winter Notebook
+Tagline: Frost, holly and candlelight.
+Description: One or two sentences about what is inside.
+Highlight: The page you are proudest of
+Pages: 34
+Theme: Story & Field
+Colors: #1E2A44 #5B1E35 #C69A3F
